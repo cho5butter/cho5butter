@@ -1,66 +1,56 @@
-<a href="https://c5bt.jp/"><img align="right" width="35%" alt="ちょこばた" src="https://c5bt.jp/images/hero-isometric-cutout.png?v=15"></a>
+<p align="center">
+  <a href="https://c5bt.jp/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/hero-dark.svg"><img width="100%" alt="ちょこばた — SINCE 2008 趣味でWebサービスを作ったり、写真を撮ったり、旅行に出かけたりしています。作ったものや旅の記録は、公式サイトにまとめています。" src="./assets/hero-light.svg"></picture></a>
+</p>
 
-<sub>SINCE 2008</sub>
+<p align="center">
+  <a href="https://c5bt.jp/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-website-dark.svg"><img height="48" alt="ちょこばた公式サイト ↗ c5bt.jp" src="./assets/btn-website-light.svg"></picture></a>&nbsp;&nbsp;<a href="https://c5bt.jp/about"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-about-dark.svg"><img height="48" alt="プロフィール" src="./assets/btn-about-light.svg"></picture></a>&nbsp;&nbsp;<a href="https://c5bt.jp/contact"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-contact-dark.svg"><img height="48" alt="お問い合わせ" src="./assets/btn-contact-light.svg"></picture></a>
+</p>
 
-# ちょこばた
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/marquee-dark.svg"><img width="100%" alt="CHOCOBATA ちょこばた SINCE 2008" src="./assets/marquee-light.svg"></picture>
+</p>
 
-趣味でWebサービスを作ったり、写真を撮ったり、旅行に出かけたりしています。  
-作ったものや旅の記録は、公式サイトにまとめています。
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-website-dark.svg"><img width="100%" alt="Official Website" src="./assets/sec-website-light.svg"></picture>
+</p>
 
-**[ちょこばた公式サイト　↗ c5bt.jp](https://c5bt.jp/)**
+<p align="center">
+  <a href="https://c5bt.jp/works"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-works-dark.svg"><img width="49%" alt="Works ↗ 写真・映像などの作品" src="./assets/card-works-light.svg"></picture></a> <a href="https://c5bt.jp/products"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-products-dark.svg"><img width="49%" alt="Products ↗ 自作のWebサービス・アプリ" src="./assets/card-products-light.svg"></picture></a>
+</p>
 
-[プロフィール](https://c5bt.jp/about) ・ [お問い合わせ](https://c5bt.jp/contact)
+<p align="center">
+  <a href="https://c5bt.jp/blog"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-blog-dark.svg"><img width="49%" alt="Blog ↗ 日々の出来事や旅行記" src="./assets/card-blog-light.svg"></picture></a> <a href="https://c5bt.jp/features"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/card-features-dark.svg"><img width="49%" alt="Features ↗ 旅行や趣味に関する特集記事" src="./assets/card-features-light.svg"></picture></a>
+</p>
 
-<br clear="all">
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-products-dark.svg"><img width="100%" alt="Products" src="./assets/sec-products-light.svg"></picture>
+</p>
 
----
+<p align="center">
+  <a href="https://c5bt.jp/products/berth"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/prod-berth-dark.svg"><img width="100%" alt="Berth — クルーズ船の寄港情報" src="./assets/prod-berth-light.svg"></picture></a><br>
+  <a href="https://c5bt.jp/products/contrail"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/prod-contrail-dark.svg"><img width="100%" alt="Contrail — 航空ファン向けのフライトログ・無線周波数共有" src="./assets/prod-contrail-light.svg"></picture></a><br>
+  <a href="https://c5bt.jp/products/menpita"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/prod-menpita-dark.svg"><img width="100%" alt="メンピタ — バーコードで使える即席麺タイマー" src="./assets/prod-menpita-light.svg"></picture></a><br>
+  <a href="https://c5bt.jp/products/nukit"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/prod-nukit-dark.svg"><img width="100%" alt="Nukit — ブラウザで画像の背景を削除" src="./assets/prod-nukit-light.svg"></picture></a>
+</p>
 
-## Official Website
+<p align="right">
+  <a href="https://c5bt.jp/products"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/btn-products-more-dark.svg"><img height="44" alt="プロダクト一覧 ↗" src="./assets/btn-products-more-light.svg"></picture></a>
+</p>
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://c5bt.jp/works">Works ↗</a></h3>
-      写真・映像などの作品
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://c5bt.jp/products">Products ↗</a></h3>
-      自作のWebサービス・アプリ
-    </td>
-  </tr>
-  <tr>
-    <td width="50%" valign="top">
-      <h3><a href="https://c5bt.jp/blog">Blog ↗</a></h3>
-      日々の出来事や旅行記
-    </td>
-    <td width="50%" valign="top">
-      <h3><a href="https://c5bt.jp/features">Features ↗</a></h3>
-      旅行や趣味に関する特集記事
-    </td>
-  </tr>
-</table>
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sec-sns-dark.svg"><img width="100%" alt="SNS" src="./assets/sec-sns-light.svg"></picture>
+</p>
 
-## Products
+<p align="left">
+  <a href="https://x.com/__cho__"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sns-x-dark.svg"><img height="50" alt="X @__cho__" src="./assets/sns-x-light.svg"></picture></a>&nbsp;&nbsp;<a href="https://www.youtube.com/@c5bt"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sns-youtube-dark.svg"><img height="50" alt="YouTube @c5bt" src="./assets/sns-youtube-light.svg"></picture></a>&nbsp;&nbsp;<a href="https://www.instagram.com/cho5gra/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/sns-instagram-dark.svg"><img height="50" alt="Instagram @cho5gra" src="./assets/sns-instagram-light.svg"></picture></a>
+</p>
 
-| | |
-| :--- | :--- |
-| [Berth](https://c5bt.jp/products/berth) | クルーズ船の寄港情報 |
-| [Contrail](https://c5bt.jp/products/contrail) | 航空ファン向けのフライトログ・無線周波数共有 |
-| [メンピタ](https://c5bt.jp/products/menpita) | バーコードで使える即席麺タイマー |
-| [Nukit](https://c5bt.jp/products/nukit) | ブラウザで画像の背景を削除 |
+<br>
 
-[プロダクト一覧 ↗](https://c5bt.jp/products)
+<p align="center">
+  <a href="https://6me.tech/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/rokumei-dark.svg"><img width="100%" alt="制作・開発のご依頼は 鹿鳴技研 ↗ へ。" src="./assets/rokumei-light.svg"></picture></a>
+</p>
 
----
-
-## SNS
-
-[![X](https://img.shields.io/badge/X-%40__cho__-493326?style=flat-square&logo=x&logoColor=white)](https://x.com/__cho__)
-[![YouTube](https://img.shields.io/badge/YouTube-%40c5bt-493326?style=flat-square&logo=youtube&logoColor=white)](https://www.youtube.com/@c5bt)
-[![Instagram](https://img.shields.io/badge/Instagram-%40cho5gra-493326?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/cho5gra/)
-
----
-
-制作・開発のご依頼は [鹿鳴技研 ↗](https://6me.tech/) へ。
-
-<p align="right"><sub><a href="https://c5bt.jp/">ちょこばた / c5bt.jp</a></sub></p>
+<p align="right">
+  <a href="https://c5bt.jp/"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/footer-dark.svg"><img width="100%" alt="ちょこばた / c5bt.jp" src="./assets/footer-light.svg"></picture></a>
+</p>
